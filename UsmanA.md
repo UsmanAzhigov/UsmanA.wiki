@@ -9,7 +9,7 @@
 
 [![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=UsmanAzhigov&theme=dark&layout=compact)](https://github.com/Chel06/github-readme-stats)
 
-[![KnlnKS's LeetCode stats](https://leetcode-stats-six.vercel.app/api?username=Chel06&theme=dark)](https://github.com/UsmanAzhigov/leetcode-stats)
+[![UsmanAzhigov LeetCode stats](https://leetcode-stats-six.vercel.app/api?username=Chel06&theme=dark)](https://github.com/UsmanAzhigov/leetcode-stats)
 
 ---
 
